@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+altair
+joblib
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+Sastrawi
+openpyxl
